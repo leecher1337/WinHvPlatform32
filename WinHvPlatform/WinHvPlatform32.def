@@ -1,13 +1,19 @@
 LIBRARY
 EXPORTS
+WHvGetCapability
 WHvCreatePartition
 WHvSetupPartition
+WHvDeletePartition
+WHvSetPartitionProperty
 WHvMapGpaRange
 WHvUnmapGpaRange
+WHvTranslateGva
+WHvQueryGpaRangeDirtyBitmap
 WHvCreateVirtualProcessor
-WHvGetVirtualProcessorRegisters
-WHvSetVirtualProcessorRegisters
-WHvSetPartitionProperty
+WHvDeleteVirtualProcessor
 WHvRunVirtualProcessor
 WHvCancelRunVirtualProcessor
+WHvGetVirtualProcessorRegisters
+WHvSetVirtualProcessorRegisters
+whp32_load_status
 
